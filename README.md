@@ -1,106 +1,118 @@
-# 👋 Hi! I'm **Muhammad Iqram**
-### 🧠 Aspiring Software Engineer | Machine Learning Enthusiast | Backend Developer
+# Muhammad Iqram 👋
+### 🧠 Machine Learning & Computer Vision Engineer | ⚙️ Backend Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Building+intelligent+and+scalable+systems;Passionate+about+Machine+Learning+%26+Backend+Development;Always+learning%2C+always+improving!+🚀" alt="Typing SVG">
-</p>
-
----
-
-## 🚀 Tech Stack & Tools
-
-### 🧩 Backend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres" alt="Backend Skills" />
-</p>
-
-**Expertise:** Building robust APIs using **Django REST Framework**, implementing authentication, data validation, and secure storage systems.
+![Python](https://img.shields.io/badge/Python-Expert-blue)
+![Machine Learning](https://img.shields.io/badge/MachineLearning-Active-brightgreen)
+![Django](https://img.shields.io/badge/Django-Backend-darkgreen)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-ComputerVision-orange)
+![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-success)
 
 ---
 
-### 🤖 Machine Learning & AI
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,keras,opencv" alt="Machine Learning" />
-</p>
+## 🚀 About Me  
+I’m an aspiring **Machine Learning Engineer** with hands-on experience in **deep learning, computer vision, and backend API development**.  
 
-Hands-on experience developing, training, and deploying deep learning models — from data preprocessing to real-world inference using **YOLOv8** and **CNN architectures**.
+I specialize in building **end-to-end AI systems** — from **data preprocessing → model training → deployment via APIs** — focused on solving real-world problems with scalable solutions.
 
 ---
 
-### 💻 Programming & Other Skills
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,html,css,git,vscode,linux" alt="Programming Skills" />
-</p>
+## 🚀 Tech Stack & Tools  
 
-Strong grasp of **Data Structures & Algorithms**, database design, and performance optimization.  
-Committed to clean, test-driven, and maintainable codebases.
+### 🤖 Machine Learning & AI  
+- Deep Learning (CNNs, Neural Networks)  
+- Object Detection (YOLOv8)  
+- NLP (TF-IDF, Sentiment Analysis)  
+- Model Evaluation & Optimization  
+- Data Preprocessing & Feature Engineering  
 
----
+### 🧩 Backend Development  
+- Django & Django REST Framework  
+- REST API Design & Development  
+- Authentication & Secure File Handling  
+- Scalable ML Inference Systems  
 
-<p align="center">
-  <a href="https://iqramzargar.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Visit Portfolio">
-  </a>
-</p>
+### 💻 Programming & Core Skills  
+- Python, Java, C, C++  
+- Data Structures & Algorithms  
+- Database Design (SQL)  
+- Clean, Maintainable Code Practices  
 
-> 💼 **Explore my [Portfolio](https://iqramzargar.netlify.app)** to see my full skillset, detailed projects, and learning milestones.
-
----
-
-## 🧪 Machine Learning Projects
-
-### 🎯 YOLOv8 Custom Object Detection *(Independent Project)*
-**June 2025**  
-**Tech:** Python, YOLOv8, Colab, NumPy, Matplotlib  
-
-- Trained a YOLOv8s model on a custom-labeled dataset.  
-- Configured 25 epochs, 224×224 image size, and custom `data.yaml`.  
-- Evaluated results using confusion matrix and visualized bounding boxes.  
-- Automated pipeline using the **Ultralytics Python library**.
+### ⚙️ Tools & Platforms  
+- Git & GitHub  
+- Streamlit (ML App Deployment)  
+- Google Colab, VS Code  
+- Postman  
 
 ---
 
-### 🖼️ DetectronV8
-**July 2025**  
-**Tech:** Django REST Framework, YOLOv8, Computer Vision  
+## 💼 Experience  
 
-- Built a **RESTful API** to handle user uploads and YOLOv8 inference.  
-- Returned annotated images with bounding boxes and confidence scores.  
-- Integrated **secure media storage** and optimized model loading for faster response times.
-
----
-
-### 🐱🐶 Cat vs Dog Image Classifier (CNN)
-**June 2025**  
-**Tech:** Python, TensorFlow/Keras, NumPy, Pandas  
-
-- Achieved **92% accuracy** using a CNN trained on image datasets.  
-- Applied **data augmentation** and preprocessing for improved generalization.  
-- Evaluated the model with a **confusion matrix** for better precision and recall.
+### 🧑‍💻 AI/ML Intern – Aseef IT Consultancy *(Feb 2026 – Present)*  
+- Performed **EDA, preprocessing, and feature engineering** on datasets (Titanic, Loan).  
+- Built **Regression & Classification models** using Scikit-learn.  
+- Developed a **Loan Approval Prediction system** using ML pipelines.  
+- Created a **Sentiment Analysis web app** using TF-IDF + Streamlit.  
+- Maintained reproducible workflows using GitHub & Colab.  
 
 ---
 
-## 🎯 Goals & Vision
-
-- 🧠 Master advanced **Deep Learning architectures** (GANs, Transformers, RL).  
-- 🌍 Contribute actively to **Open Source AI** and backend communities.  
-- 🔒 Design **scalable, secure systems** using modern best practices.
-
----
-
-## 📬 Let’s Connect!
-<p align="center">
-  <a href="https://www.linkedin.com/in/iqram-zargar-750709375" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://iqramzargar.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:iqramzargar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+### 🎓 Machine Learning Trainee – NIT Srinagar *(Aug 2025)*  
+- Built **CNN-based image classifier (Cat vs Dog)**.  
+- Worked on **YOLOv8 object detection** with custom datasets.  
+- Studied architectures: R-CNN, Faster R-CNN, YOLO, Transformers.  
+- Gained hands-on experience in **computer vision pipelines**.  
 
 ---
 
-### ✨ “Learning never stops — every line of code brings me closer to mastery.”
+## 🧪 Projects  
+
+### 🎯 DetectronV8 *(Sep 2025)*  
+**Tech:** Django REST Framework, YOLOv8  
+- Built a **full-stack object detection platform**.  
+- Developed **REST APIs for image upload & inference**.  
+- Optimized **model loading pipeline** for faster responses.  
+- Returned annotated images with bounding boxes & confidence scores.  
+
+---
+
+### 🐱🐶 Image Classifier (CNN) *(Jun 2025)*  
+**Tech:** TensorFlow/Keras, Python  
+- Achieved **~92% accuracy** on Cat vs Dog dataset.  
+- Applied **data augmentation & preprocessing**.  
+- Evaluated using **confusion matrix, precision & recall**.  
+
+---
+
+### 💧 IoT Water Pump Automation *(Nov 2025)*  
+**Tech:** Raspberry Pi, Python  
+- Built an **automated water level control system**.  
+- Integrated **float sensors & relay circuitry**.  
+- Implemented logic for **automatic pump control**.  
+
+---
+
+## 🎯 Goals & Vision  
+- 🧠 Master advanced AI (Transformers, GANs, RL)  
+- ⚡ Build scalable, production-grade ML systems  
+- 🌍 Contribute to open-source AI & backend projects  
+- 🔒 Design secure and efficient architectures  
+
+---
+
+## 📬 Let’s Connect!  
+- 📧 Email: iqramzargar@gmail.com  
+- 💼 LinkedIn: [Muhammad Iqram](https://www.linkedin.com/in/iqram-zargar-750709375/)  
+- 💻 GitHub: [IqramZargar](https://github.com/IqramZargar)  
+
+---
+
+## 📊 GitHub Stats  
+
+![Iqram's GitHub stats](https://github-readme-stats.vercel.app/api?username=IqramZargar&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IqramZargar&layout=compact&theme=radical)
+
+---
+
+## ✨ Quote  
+> “Learning never stops — every line of code brings me closer to mastery.”
