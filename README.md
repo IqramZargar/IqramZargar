@@ -1,18 +1,18 @@
 # Muhammad Iqram 👋
-### 🧠 Machine Learning & Computer Vision Engineer | ⚙️ Backend Developer
+### 🧠 Machine Learning & Computer Vision Engineer
 
 ![Python](https://img.shields.io/badge/Python-Expert-blue)
 ![Machine Learning](https://img.shields.io/badge/MachineLearning-Active-brightgreen)
-![Django](https://img.shields.io/badge/Django-Backend-darkgreen)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-ComputerVision-orange)
+![Deep Learning](https://img.shields.io/badge/DeepLearning-CNNs-orange)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-ComputerVision-red)
 ![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-success)
 
 ---
 
 ## 🚀 About Me  
-I’m an aspiring **Machine Learning Engineer** with hands-on experience in **deep learning, computer vision, and backend API development**.  
+I’m an aspiring **Machine Learning Engineer** with hands-on experience in **deep learning, computer vision, and model deployment**.  
 
-I specialize in building **end-to-end AI systems** — from **data preprocessing → model training → deployment via APIs** — focused on solving real-world problems with scalable solutions.
+I specialize in building **end-to-end AI systems** — from **data preprocessing → model training → evaluation → deployment** — focused on solving real-world problems.
 
 ---
 
@@ -24,12 +24,6 @@ I specialize in building **end-to-end AI systems** — from **data preprocessing
 - NLP (TF-IDF, Sentiment Analysis)  
 - Model Evaluation & Optimization  
 - Data Preprocessing & Feature Engineering  
-
-### 🧩 Backend Development  
-- Django & Django REST Framework  
-- REST API Design & Development  
-- Authentication & Secure File Handling  
-- Scalable ML Inference Systems  
 
 ### 💻 Programming & Core Skills  
 - Python, Java, C, C++  
@@ -67,11 +61,10 @@ I specialize in building **end-to-end AI systems** — from **data preprocessing
 ## 🧪 Projects  
 
 ### 🎯 DetectronV8 *(Sep 2025)*  
-**Tech:** Django REST Framework, YOLOv8  
-- Built a **full-stack object detection platform**.  
-- Developed **REST APIs for image upload & inference**.  
-- Optimized **model loading pipeline** for faster responses.  
-- Returned annotated images with bounding boxes & confidence scores.  
+**Tech:** YOLOv8, Computer Vision  
+- Built an **object detection system** using YOLOv8.  
+- Processed images and generated **annotated outputs with bounding boxes**.  
+- Optimized **model performance and inference pipeline**.  
 
 ---
 
@@ -94,8 +87,8 @@ I specialize in building **end-to-end AI systems** — from **data preprocessing
 ## 🎯 Goals & Vision  
 - 🧠 Master advanced AI (Transformers, GANs, RL)  
 - ⚡ Build scalable, production-grade ML systems  
-- 🌍 Contribute to open-source AI & backend projects  
-- 🔒 Design secure and efficient architectures  
+- 🌍 Contribute to open-source AI projects  
+- 🔒 Design efficient and optimized AI solutions  
 
 ---
 
