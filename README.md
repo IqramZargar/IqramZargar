@@ -1,111 +1,130 @@
 # Muhammad Iqram 👋
-### 🧠 Machine Learning & Computer Vision Engineer
+### 🧠 Machine Learning & Computer Vision Engineer  
 
-![Python](https://img.shields.io/badge/Python-Expert-blue)
-![Machine Learning](https://img.shields.io/badge/MachineLearning-Active-brightgreen)
-![Deep Learning](https://img.shields.io/badge/DeepLearning-CNNs-orange)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-ComputerVision-red)
-![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-success)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Machine+Learning+Engineer;Computer+Vision+Enthusiast;Deep+Learning+Builder;Always+Learning+AI&center=true&width=500&height=45">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Expert-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Active-brightgreen?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Deep%20Learning-CNNs-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Computer%20Vision-YOLOv8-red?style=for-the-badge">
+</p>
 
 ---
 
 ## 🚀 About Me  
-I’m an aspiring **Machine Learning Engineer** with hands-on experience in **deep learning, computer vision, and model deployment**.  
 
-I specialize in building **end-to-end AI systems** — from **data preprocessing → model training → evaluation → deployment** — focused on solving real-world problems.
+I’m a **Machine Learning Engineer in progress**, focused on building **real-world AI systems** using **Deep Learning and Computer Vision**.  
+
+I specialize in:  
+- 🔬 Turning raw data into **trained, optimized ML models**  
+- 🧠 Designing **deep learning architectures (CNNs, YOLO)**  
+- ⚡ Building **end-to-end ML pipelines** from training to inference  
 
 ---
 
-## 🚀 Tech Stack & Tools  
+## 🧠 Core Expertise  
 
-### 🤖 Machine Learning & AI  
-- Deep Learning (CNNs, Neural Networks)  
-- Object Detection (YOLOv8)  
-- NLP (TF-IDF, Sentiment Analysis)  
-- Model Evaluation & Optimization  
-- Data Preprocessing & Feature Engineering  
+- **Machine Learning:** Regression, Classification  
+- **Deep Learning:** CNNs, Neural Networks  
+- **Computer Vision:** YOLOv8, Image Classification  
+- **NLP:** TF-IDF, Sentiment Analysis  
+- **Optimization:** Hyperparameter tuning, evaluation metrics  
+- **Data:** Preprocessing, Feature Engineering, EDA  
 
-### 💻 Programming & Core Skills  
-- Python, Java, C, C++  
-- Data Structures & Algorithms  
-- Database Design (SQL)  
-- Clean, Maintainable Code Practices  
+---
 
-### ⚙️ Tools & Platforms  
-- Git & GitHub  
-- Streamlit (ML App Deployment)  
-- Google Colab, VS Code  
-- Postman  
+## 🛠️ Tech Stack  
+
+**Languages**  
+`Python` `Java` `C` `C++`  
+
+**ML & DL Libraries**  
+`TensorFlow` `Keras` `Scikit-learn`  
+
+**Data Tools**  
+`NumPy` `Pandas` `Matplotlib` `Seaborn`  
+
+**Tools**  
+`Git` `GitHub` `Streamlit` `Colab` `VS Code`  
 
 ---
 
 ## 💼 Experience  
 
-### 🧑‍💻 AI/ML Intern – Aseef IT Consultancy *(Feb 2026 – Present)*  
-- Performed **EDA, preprocessing, and feature engineering** on datasets (Titanic, Loan).  
-- Built **Regression & Classification models** using Scikit-learn.  
-- Developed a **Loan Approval Prediction system** using ML pipelines.  
-- Created a **Sentiment Analysis web app** using TF-IDF + Streamlit.  
-- Maintained reproducible workflows using GitHub & Colab.  
+### 🧑‍💻 AI/ML Intern — Aseef IT Consultancy *(Feb 2026 – Present)*  
+- Built **ML pipelines** for structured datasets (Titanic, Loan Prediction)  
+- Developed **classification & regression models** with performance evaluation  
+- Created a **Loan Prediction System** using ML + Deep Learning  
+- Deployed a **Sentiment Analysis app** using Streamlit  
+- Maintained reproducible workflows with GitHub  
 
 ---
 
-### 🎓 Machine Learning Trainee – NIT Srinagar *(Aug 2025)*  
-- Built **CNN-based image classifier (Cat vs Dog)**.  
-- Worked on **YOLOv8 object detection** with custom datasets.  
-- Studied architectures: R-CNN, Faster R-CNN, YOLO, Transformers.  
-- Gained hands-on experience in **computer vision pipelines**.  
+### 🎓 Machine Learning Trainee — NIT Srinagar *(Aug 2025)*  
+- Built a **CNN Image Classifier (92% accuracy)**  
+- Trained **YOLOv8 model on custom dataset**  
+- Explored **R-CNN, Faster R-CNN, YOLO, Transformers**  
+- Worked on **end-to-end computer vision pipelines**  
 
 ---
 
-## 🧪 Projects  
+## 🧪 Featured Projects  
 
-### 🎯 DetectronV8 *(Sep 2025)*  
-**Tech:** YOLOv8, Computer Vision  
-- Built an **object detection system** using YOLOv8.  
-- Processed images and generated **annotated outputs with bounding boxes**.  
-- Optimized **model performance and inference pipeline**.  
-
----
-
-### 🐱🐶 Image Classifier (CNN) *(Jun 2025)*  
-**Tech:** TensorFlow/Keras, Python  
-- Achieved **~92% accuracy** on Cat vs Dog dataset.  
-- Applied **data augmentation & preprocessing**.  
-- Evaluated using **confusion matrix, precision & recall**.  
+### 🎯 DetectronV8  
+**YOLOv8 | Computer Vision**  
+- Developed an **object detection system** using YOLOv8  
+- Generated **real-time bounding box predictions**  
+- Optimized inference for **better performance**  
 
 ---
 
-### 💧 IoT Water Pump Automation *(Nov 2025)*  
-**Tech:** Raspberry Pi, Python  
-- Built an **automated water level control system**.  
-- Integrated **float sensors & relay circuitry**.  
-- Implemented logic for **automatic pump control**.  
+### 🐱🐶 Image Classifier (CNN)  
+**TensorFlow/Keras**  
+- Achieved **~92% accuracy**  
+- Applied **data augmentation & preprocessing**  
+- Evaluated using **confusion matrix & metrics**  
 
 ---
 
-## 🎯 Goals & Vision  
-- 🧠 Master advanced AI (Transformers, GANs, RL)  
-- ⚡ Build scalable, production-grade ML systems  
-- 🌍 Contribute to open-source AI projects  
-- 🔒 Design efficient and optimized AI solutions  
+### 💧 IoT Water Pump Automation  
+**Raspberry Pi | Python**  
+- Built an **automated water control system**  
+- Integrated **sensors + relay circuitry**  
+- Implemented **real-time control logic**  
 
 ---
 
-## 📬 Let’s Connect!  
-- 📧 Email: iqramzargar@gmail.com  
-- 💼 LinkedIn: [Muhammad Iqram](https://www.linkedin.com/in/iqram-zargar-750709375/)  
-- 💻 GitHub: [IqramZargar](https://github.com/IqramZargar)  
+## 📊 GitHub Analytics  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IqramZargar&show_icons=true&theme=radical" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IqramZargar&layout=compact&theme=radical" height="150">
+</p>
 
 ---
 
-## 📊 GitHub Stats  
+## 🎯 Current Focus  
 
-![Iqram's GitHub stats](https://github-readme-stats.vercel.app/api?username=IqramZargar&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IqramZargar&layout=compact&theme=radical)
+- 🧠 Advanced Deep Learning (Transformers, GANs)  
+- 🎥 Real-time Computer Vision Systems  
+- ⚡ Model Optimization & Deployment  
+- 📊 Building strong ML portfolio projects  
 
 ---
 
-## ✨ Quote  
-> “Learning never stops — every line of code brings me closer to mastery.”
+## 🌐 Connect With Me  
+
+<p align="center">
+  <a href="mailto:iqramzargar@gmail.com"><img src="https://img.shields.io/badge/Email-Drop%20a%20Message-red?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/iqram-zargar-750709375/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge"></a>
+  <a href="https://github.com/IqramZargar"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge"></a>
+</p>
+
+---
+
+## ✨ Philosophy  
+
+> “Learning never stops — every model trained brings me closer to mastery.”
