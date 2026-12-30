@@ -73,12 +73,23 @@ Python · FastAPI · YOLOv8 · OpenCV
 - Implemented image upload and annotated output generation.
 - Deployed the application on Render.
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IqramZargar&show_icons=true&theme=radical" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IqramZargar&layout=compact&theme=radical" height="150">
+  <img src="https://github-stats-extended.vercel.app/api?username=IqramZargar&show_icons=true&theme=radical&hide_border=true" height="180" alt="GitHub Stats" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=IqramZargar&layout=compact&theme=radical&hide_border=true" height="180" alt="Top Languages" />
 </p>
+
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=IqramZargar&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+
 
 ## 🎯 Current Focus
 
